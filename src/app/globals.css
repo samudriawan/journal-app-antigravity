@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #09090b; /* Zinc 950 */
+  --color-foreground: #fafafa;
+  --color-panel: rgba(24, 24, 27, 0.6); /* Zinc 900 with opacity */
+  --color-emerald-custom: #10b981;
+  --color-rose-custom: #f43f5e;
+  --color-border: #27272a; /* Zinc 800 */
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans), sans-serif;
+  background-image: 
+    radial-gradient(ellipse at top left, rgba(16, 185, 129, 0.05), transparent 40%),
+    radial-gradient(ellipse at bottom right, rgba(244, 63, 94, 0.05), transparent 40%);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+/* Glassmorphism utilities */
+@utility glass {
+  background: var(--color-panel);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--color-border);
+}
