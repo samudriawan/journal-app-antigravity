@@ -1,5 +1,7 @@
 # Crypto Trading Journal 📊
 
+**This project is built using Anti Gravity**
+
 A sleek, premium, and lightning-fast cryptocurrency trading journal built with Next.js 14+ and Supabase. Designed for traders who need a beautiful, no-nonsense interface to log and track their performance.
 
 ![Dark Mode UI](public/screenshot.png)
